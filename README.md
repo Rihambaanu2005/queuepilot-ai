@@ -8,14 +8,14 @@ QueuePilot AI is a production-inspired, highly resilient Distributed Job Schedul
 
 To review the specific deliverables requested in the assignment, navigate to:
 1. **System Architecture**:
-   - **[architecture_diagram.md](file:///C:/Users/HP/.gemini/antigravity/scratch/queuepilot_ai/docs/architecture_diagram.md)**: Diagrams documenting system flow and job lifecycle state machine transitions (`Queued` → `Scheduled` → `Claimed` → `Running` → `Completed/Failed`).
+   - **[architecture_diagram.md](docs/architecture_diagram.md)**: Diagrams documenting system flow and job lifecycle state machine transitions (`Queued` → `Scheduled` → `Claimed` → `Running` → `Completed/Failed`).
 2. **Database Design & ERD**:
-   - **[er_diagram.md](file:///C:/Users/HP/.gemini/antigravity/scratch/queuepilot_ai/docs/er_diagram.md)**: Mermaid entity relationship diagram.
-   - **[design_decisions.md](file:///C:/Users/HP/.gemini/antigravity/scratch/queuepilot_ai/docs/design_decisions.md)**: In-depth technical write-up describing primary keys, foreign keys, row indexing strategy, cascade behaviors, and database normalization.
+   - **[er_diagram.md](docs/er_diagram.md)**: Mermaid entity relationship diagram.
+   - **[design_decisions.md](docs/design_decisions.md)**: In-depth technical write-up describing primary keys, foreign keys, row indexing strategy, cascade behaviors, and database normalization.
 3. **Design Trade-offs Document**:
-   - Covered comprehensively within **[design_decisions.md](file:///C:/Users/HP/.gemini/antigravity/scratch/queuepilot_ai/docs/design_decisions.md)** (covers SELECT FOR UPDATE SKIP LOCKED vs distributed locks, SQLite fallback constraints, WebSockets vs short polling, etc.).
+   - Covered comprehensively within **[design_decisions.md](docs/design_decisions.md)** (covers SELECT FOR UPDATE SKIP LOCKED vs distributed locks, SQLite fallback constraints, WebSockets vs short polling, etc.).
 4. **Automated Unit Tests**:
-   - **[test_scheduler.py](file:///C:/Users/HP/.gemini/antigravity/scratch/queuepilot_ai/backend/tests/test_scheduler.py)**: Test suite covering registration, concurrency bounds, atomic claims, exponential backoffs, and Dead Letter Queue enqueues.
+   - **[test_scheduler.py](backend/tests/test_scheduler.py)**: Test suite covering registration, concurrency bounds, atomic claims, exponential backoffs, and Dead Letter Queue enqueues.
 5. **API Documentation**:
    - Exposed dynamically via FastAPI Swagger: [http://127.0.0.1:8000/docs](http://127.0.0.1:8000/docs).
 
